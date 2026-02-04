@@ -1,0 +1,7 @@
+{
+  "name": "CS EduForge Technologies",
+  "description": "A production-grade institutional platform for academic projects, certification programs, and internship verification, designed for students and educational institutions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
